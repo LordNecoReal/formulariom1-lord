@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt/BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+ 
+        <!--A tag form serve para englobar tudo que for relacionado ao nosso formulario-->>
+        <!--Action é um atributo da tag FORM que vai definir para onde os dados serão enviados-->
+        
+<Form>
+      
+        <form action="">
+
+    </form>
+<!--Fieldset é usado para agrupar elementos relacionados de um formulario-->
+        <!--Legend é usado para definir uma legenda para o fieldset-->
+<fieldset>
+    
+    <legend></legend>
+</fieldset>
+
+<!--Label Define um rotulo/etiqueta para aquele campo especifico
+-->
+<label for=""></label>
+
+<!--Input é a tag mais importante do formulario. Ela especifica um campo onde o usuario vai inserir todos os dados
+
+Type= O tipo do input
+name= Nome dado para o input
+id= identificação para o imput( Identificação unica)
+placeholder= É o texto que será exibido dentro do input
+-->
+<fieldset>
+
+                <div>
+                    <!--Campo para nome-->
+                    <input type="text" name="name" id="nome" placeholder="Digite seu nome"/>
+                    <!--Campo para email-->
+                    <label for="email"></label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu email" />
+                </div>
+                
+                <!--Campo para data de nascimento-->
+                <div>
+                    <label for="datanascimento">Data de nascimento:</label>
+                    <input type="date" name="data" id="data" />
+                    </div>
+                    </fieldset>
+<!--Required faz com que o campo seja obrigatorio-->
+<div>
+     <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="21 99999-9999" required
+                        pattern="[0-9]{2} [0-9]{5}-[0-9]{4} " />
+                    <!--2 números(dígitos) que vai de 0 até 9 
+                    5 números(dígitos) que vai de 0 até 9 - 
+                                        4 números(dígitos) que vai de 0 até 9 - 
+                    ex: 21 99999-9999
+                    -->
+</div>
+<label for="senha"> senha </label>
+    <input type="password" id="senha" placeholder="digite sua senha"
+
+</div>
+<!--Campo para estado-->
+<!--Selecionar uma opção, para cada opção, criar um option-->
+<div>                    
+ <select name="estado" id="estado">
+                        <option value="AC"> AC </option>
+                        <option value="SP"> SP </option>
+                        <option value="RJ">RJ</option>
+                        <option value="PB">PB</option>
+                    </select>
+
+</div>
+
+<fieldset> 
+
+<input type="Checkbox"
+name="novidades" id="novidades"/>
+<span>
+    Desejo receber novidades sobre filmes
+</span>
+
+</fieldset>
+
+<fieldset>
+    <div>
+    <input type="checkbox"
+    name="cliente" id="cliente" />
+    <span>Estou ciente que os dados cadastrados</span>
+    <input type="checkbox"
+    name="cliente" id="não estou ciente" />
+    <span>Não estou ciente</span>
+
+
+</div>
+
+<div>
+    <input type="radio" name="robo" id="sourobo" />
+    <label for="Sim">Sou um robô</label>
+
+    <input type="radio" name="robo" id="naosourobo" />
+    <label for="nao">Não sou um robô</label>
+</div>
+</fieldset>
+
+</main>
+    
+</body>
+</html>
